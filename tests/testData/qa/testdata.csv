@@ -1,0 +1,3 @@
+testID,skill1,skill2
+TC_01,"playwright with testers talk","cypress with testers talk"
+TC_02,"restassured with testers talk","postman with testers talk"

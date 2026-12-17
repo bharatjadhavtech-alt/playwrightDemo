@@ -1,0 +1,29 @@
+"testID","skill1","skill2"
+"TC_01","playwright by testers talk","restAssured by testers talk"
+"TC-02","cypress by testers talk","postman by testers talk"
+
+
+
+
+package com.apitesting.test;
+
+import org.testng.annotations.Test;
+
+import io.restassured.RestAssured;
+import io.restassured.http.ContentType;
+
+public class GetAPIRequest {
+
+	@Test
+	public void getUserList() {
+		RestAssured.given().contentType(ContentType.JSON)
+		.baseUri("https://reqres.in/api/users?page=2")
+		.when()
+		.get()
+		.then()
+		.assertThat()
+		.statusCode(200)
+		.statusLine("HTTP/1.1 200 OK") //protocol version(HTTP/1.1)
+        .header("Content-Type", "application/json; charset=utf-8");
+	}
+}

@@ -1,0 +1,87 @@
+Playwright interview questions – 6 years experience
+Here are 70 important questions, organized by topic and priority.
+
+6 years experience
+ Interview preparation
+
+1. Playwright fundamentals
+1. What is Playwright? What are its advantages?
+2. Explain Playwright architecture.
+3. What is the difference between Selenium and Playwright?
+4. Which browsers does Playwright support?
+5. What is the difference between Browser, BrowserContext and Page?
+6. What is the difference between browser.newPage() and context.newPage()?
+7. What is Playwright Test Runner?
+8. What is the purpose of playwright.config.js?
+9. What is the difference between headed and headless execution?
+10. What is the difference between page.goto() and page.navigate()?
+2. Framework and Page Object Model (POM)
+11. Explain your Playwright framework architecture. ⭐
+12. How do you implement Page Object Model in Playwright? ⭐
+13. What is the purpose of BasePage?
+14. How do you reuse common methods across multiple page classes?
+15. What is inheritance in JavaScript? How do you use extends and super()?
+16. How do you manage test data in Playwright?
+17. How do you manage environment-specific URLs?
+18. How do you implement reusable login functionality? ⭐
+19. What is storageState? How do you reuse authentication? ⭐
+20. How do you organize test cases into multiple projects?
+3. Locators, waits and assertions
+21. What are the different locators available in Playwright?
+22. Difference between locator(), getByRole() and getByText()?
+23. What is the difference between CSS and XPath?
+24. How do you handle dynamic elements?
+25. How do you handle multiple matching elements using first(), last() and nth()?
+26. What is auto-waiting in Playwright? ⭐
+27. Difference between waitForSelector() and expect()?
+28. What is the difference between waitForLoadState() and waitForTimeout()?
+29. How do you handle dropdowns, checkboxes and radio buttons?
+30. What are the different assertions available in Playwright?
+4. Advanced Playwright concepts
+31. How do you handle multiple tabs and windows?
+32. Difference between page.waitForEvent('popup') and context.waitForEvent('page')?
+33. How do you handle file uploads?
+34. How do you handle file downloads?
+35. How do you take screenshots of a page or element?
+36. How do you capture video recordings?
+37. What is Trace Viewer? How do you use it for debugging?
+38. How do you handle alerts and dialogs?
+39. How do you handle iframes?
+40. What is network interception? Explain page.route().
+5. JavaScript, API and test data
+41. Difference between var, let and const?
+42. What are promises and async/await?
+43. Difference between map(), filter() and forEach()?
+44. What are arrow functions?
+45. What is the difference between == and ===?
+46. How do you perform API testing using Playwright?
+47. How do you validate API status code, headers and response body?
+48. How do you perform GET, POST, PUT, PATCH and DELETE requests?
+49. How do you pass authentication tokens in API requests?
+50. How do you validate API response data against database data?
+
+6. Execution, debugging and Jenkins
+51. What is the difference between fullyParallel and workers?
+52. How do you configure retries in Playwright?
+53. How do you run only failed test cases in Jenkins using Playwright? ⭐
+54. How do you execute tests using tags such as smoke and regression?
+55. How do you configure HTML reports?
+56. How do you execute Playwright tests in Jenkins using a Jenkinsfile? ⭐
+    How do you run only failed test cases in Jenkins using Playwright? ⭐
+57. How do you investigate tests that fail in Jenkins but pass locally? ⭐
+58. How do you configure multiple browsers in Playwright?
+59. How do you execute tests in CI/CD pipelines?
+60. How do you troubleshoot flaky tests?
+
+7. Real-time scenario-based questions
+These are particularly important for a 6-year experienced automation engineer.
+61. Your test passes locally but fails in Jenkins. How do you troubleshoot it? ⭐
+62. Login is required for only some test cases. How do you manage authentication? ⭐
+63. Your application has dynamic IDs. How do you identify elements?
+64. Your test cases are taking too much execution time. How do you optimize them?
+65. How do you handle a test case that fails intermittently?
+66. How do you run only failed test cases without losing the original failure report?
+67. How do you handle expired authentication sessions?
+68. How do you handle dependent test cases?
+69. How do you design a Playwright framework from scratch?
+70. How do you decide which test cases should be automated and which should remain manual?

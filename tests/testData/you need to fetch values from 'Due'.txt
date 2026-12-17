@@ -1,0 +1,56 @@
+you need to fetch values from 'Due' column from this 'Example 1' table and validate with below String array if same or not
+ 
+string[] expectedValues= ["$50.00", "$51.00","$100.00","$50.00"];
+
+
+
+import {text, expect} from '@playwright/test'
+
+test ('web table handle', async({page})=>{
+
+const headers = page.locator('table thead th')
+
+const headersCount = await headers.count();
+
+let targetColumnIndex = -1;
+
+for(let i = 0; i< headersCount; i++){
+
+let text = (await headers.nth(i).textContent()).trim();
+
+if(text === 'Due'){
+
+targetColumnIndex = i;
+break;
+
+}
+}
+
+expect(targetColumnIndex).not.toBe(-1);
+
+
+const row = await page.locator('table tbody tr');
+
+const reqrow = await row.locator('td').filter({})
+
+
+expect(reqrow).toHaveContains('$50.00');
+
+
+})
+-----------------------------------------------------------------------------------------
+import {text, expect} from '@playwright/test'
+
+test ('Api testing', async({request})=>{
+
+await response = request.get("https://www.google.gom")
+
+expect(response.status().toBe(200);
+
+
+})
+
+
+
+
+
